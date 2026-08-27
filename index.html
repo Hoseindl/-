@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f9f5ff">
+  <meta name="description" content="Birthday Mystery Game">
+  <title>Birthday Mystery ✦</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="topbar">
+    <div class="brand"><span class="brand-dot"></span> Birthday Mystery</div>
+    <button class="icon-btn" id="themeToggle" aria-label="تغییر حالت نمایش">☾</button>
+  </header>
+
+  <main class="app-shell">
+    <section class="screen active" id="startScreen">
+      <div class="hero-card surface">
+        <div class="eyebrow">A little surprise for you ✦</div>
+        <div class="number-badge">16</div>
+        <h1>آماده‌ای؟</h1>
+        <p>چند مرحله، چند معما و کلی مسخره‌بازی در انتظارته. آخرش هم یه چیزی هست که باید خودت کشفش کنی. 👀</p>
+        <button class="primary-btn" id="startBtn">شروع چالش <span>←</span></button>
+        <div class="hint">بهتره با صدا و صفحه‌نمایش کامل تجربه‌اش کنی.</div>
+      </div>
+    </section>
+
+    <section class="screen" id="gameScreen">
+      <div class="game-head">
+        <div>
+          <span class="eyebrow">BIRTHDAY CHALLENGE</span>
+          <h2 id="stageTitle">مرحله اول</h2>
+        </div>
+        <div class="stage-counter" id="stageCounter">01 / 07</div>
+      </div>
+
+      <div class="progress-track"><div class="progress-value" id="progressValue"></div></div>
+
+      <article class="challenge-card surface">
+        <div class="challenge-icon" id="challengeIcon">?</div>
+        <h3 id="question"></h3>
+        <p id="description"></p>
+        <div id="answerArea"></div>
+        <button class="primary-btn full" id="submitBtn">ثبت جواب</button>
+        <div class="feedback" id="feedback" aria-live="polite"></div>
+      </article>
+    </section>
+
+    <section class="screen finale" id="finalScreen">
+      <div class="final-content">
+        <div class="final-number" id="finalNumber">16</div>
+        <div class="final-kicker">Happy Birthday</div>
+        <h1>🎉 تبریک میگم!</h1>
+        <p class="final-lead">بالاخره رسیدی به آخر این چالش، با مغز فوق‌العاده‌ات 😂❤️</p>
+
+        <div class="message-card surface">
+          <p>خواستم بهت بگم:</p>
+          <h2>تولدت مبارکککککک 🎂❤️</h2>
+          <p>خوشگل‌ترین تینیجری که می‌شناسم...</p>
+          <p>درسته یک سال خرتر و گاوتر شدی 😂</p>
+          <p>اما امیدوارم در کنارش یکمم آدم بشی و درست‌تر بشی...</p>
+          <p>چون تو هر سال خوشگل‌تر از سال قبلی میشی؛</p>
+          <p>مغز نداشته باشی فایده نداره 😂❤️</p>
+        </div>
+
+        <div class="quote-card">
+          <span>و در آخر، یه جمله از من به تو؛ یه نصیحت...</span>
+          <blockquote>
+            «تو نگرانی که مردم درباره من چه فکر می‌کنند؛
+            اما من عجله دارم که تو را مطمئن کنم که احترام من به خودم برایم بیش از هر چیزی اهمیت دارد.»
+          </blockquote>
+          <small>— از «بیچارگان»، داستایوفسکی</small>
+        </div>
+
+        <h2 class="birthday-end">❤️ تولدت مبارک</h2>
+
+        <div class="media-placeholder" id="mediaPlaceholder">
+          <span>📸</span>
+          <strong>جای عکس / ویدئوی نهایی</strong>
+          <small>فایل‌های خودت را در پوشه assets قرار بده و در script.js فعالش کن.</small>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="dialog-backdrop" id="dialog">
+    <div class="dialog surface">
+      <div class="dialog-icon">😂</div>
+      <h3>اوووپس!</h3>
+      <p id="dialogText">فکر کردی این جواب درسته؟ یه بار دیگه فکر کن...</p>
+      <button class="primary-btn full" id="dialogClose">دوباره تلاش می‌کنم</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop preload="none">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-btn" id="musicToggle" aria-label="موزیک">♫</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
